@@ -305,3 +305,5 @@ h1::after {
 }
 .policy main p { color: #d6d8dc; }
 .policy-date { color: var(--muted); }
+.policy ul { margin: 8px 0 0; padding-left: 22px; color: #d6d8dc; }
+.policy li { margin: 4px 0; }
