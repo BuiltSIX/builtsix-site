@@ -288,3 +288,20 @@ h1::after {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Privacy policy page ---------- */
+.policy { min-height: 100vh; display: flex; flex-direction: column; }
+.policy main { flex: 1 1 auto; padding: 40px 0 56px; }
+.policy-wrap { max-width: 760px; }
+.policy-logo { display: block; width: min(40vw, 150px); margin: 0 0 20px; }
+.policy h1 { font-size: clamp(2.2rem, 8vw, 3rem); }
+.policy h1::after { margin-left: 0; }
+.policy-date { margin: 16px 0 0; color: var(--muted); font-size: 0.9rem; }
+.policy h2 {
+  margin: 32px 0 8px;
+  font-family: var(--display); font-weight: 500;
+  font-size: 1.3rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--timber);
+}
+.policy main p { color: #d6d8dc; }
+.policy-date { color: var(--muted); }
